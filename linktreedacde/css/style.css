@@ -1,0 +1,198 @@
+/* RESET BÁSICO */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* VARIÁVEIS DE COR */
+:root {
+    --bg: #81D2C7;
+    --text: #0f172a;
+    --card: #ffffff;
+    --shadow: rgba(0, 0, 0, 0.12);
+
+    --whatsapp: #25D366;
+    --maps: #2563eb;
+    --site: #111827;
+    --jobs: #16a34a;
+}
+
+/* DARK MODE */
+body.dark {
+    --bg: #0f172a;
+    --text: #e5e7eb;
+    --card: #111827;
+    --shadow: rgba(0, 0, 0, 0.6);
+}
+
+/* BODY */
+body {
+    font-family: "Gabarito", sans-serif;
+    font-size: 18px;
+    line-height: 1.4;
+
+    background-color: var(--bg);
+    color: var(--text);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100vh;
+
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* CONTAINER */
+.container {
+    width: 500px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+/* TOGGLE DARK MODE */
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+
+    width: 44px;
+    height: 44px;
+
+    background-color: var(--card);
+    color: var(--text);
+
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: 0 6px 14px var(--shadow);
+    transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.1);
+}
+
+/* HEADER */
+header {
+    padding: 40px 0;
+}
+
+header .container {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* AVATAR */
+.franz img {
+    width: 100px;
+    border-radius: 50%;
+    box-shadow: 0 6px 14px var(--shadow);
+}
+
+/* LINKS */
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* BOTÕES */
+.links a {
+    position: relative;
+
+    background-color: var(--card);
+    color: var(--text);
+    text-decoration: none;
+
+    padding: 16px 22px;
+    border-radius: 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: 600;
+    font-size: 16px;
+
+    box-shadow: 0 6px 14px var(--shadow);
+    transition: all 0.3s ease;
+}
+
+/* ÍCONES */
+.links a i {
+    position: absolute;
+    left: 20px;
+    font-size: 22px;
+    transition: transform 0.3s ease;
+}
+
+/* HOVER GERAL */
+.links a:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px var(--shadow);
+}
+
+/* HOVERS ESPECÍFICOS */
+.links a.website:hover,
+.links a.whatsaap:hover {
+    background-color: var(--whatsapp);
+    color: #ffffff;
+}
+
+.links a.github:hover {
+    background-color: var(--maps);
+    color: #ffffff;
+}
+
+.links a.linkedin:hover {
+    background-color: var(--site);
+    color: #ffffff;
+}
+
+/* VAGAS — TODOS OS ESTADOS */
+.links a.jobs:hover,
+.links a.jobs:focus,
+.links a.jobs:active {
+    background-color: var(--jobs);
+    color: #ffffff;
+}
+
+/* ANIMAÇÃO DO ÍCONE */
+.links a:hover i {
+    transform: scale(1.15);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 60px 0;
+    font-size: 14px;
+    opacity: 0.75;
+}
+
+/* RESPONSIVO */
+@media (max-width: 480px) {
+    .links a {
+        font-size: 15px;
+        padding: 14px 18px;
+    }
+
+    .links a i {
+        left: 16px;
+        font-size: 20px;
+    }
+}

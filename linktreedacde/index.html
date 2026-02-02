@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>linktree2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Winicius te manda um abraço -->
+    <button class="theme-toggle" onclick="toggleTheme()">
+    <i class="fa-solid fa-moon"></i>
+</button>
+
+    <header>
+        <div class="container">
+                    <!-- inicio do avatar-->
+        <div class="franz">
+            <figure>
+                <img src="assets/147434454_748329229434681_5151037520376656032_n.jpg" alt="">
+            </figure>
+        </div>
+            <!-- fim do avatar-->
+             <div>
+                <h1>Casa Das Embalagens <br>Palmas-TO</h1>
+             </div>
+             <div>
+                <p>
+                    “A embalagem certa para valorizar seu produto.”
+                </p>
+             </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+<div class="links">
+    <a href="https://wa.me/556332157064" class="website" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+        WhatsApp - Atendimento 1
+    </a>
+
+    <a href="https://wa.me/5563999728281" class="whatsaap" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+        WhatsApp - Atendimento 2
+    </a>
+
+    <a href="https://maps.app.goo.gl/84sRp7at8xnhewqm8" class="github" target="_blank">
+    <i class="fa-solid fa-location-dot"></i>
+    Localização
+</a>
+
+<a href="https://wa.me/556332157064?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20vagas%20de%20emprego."
+   class="jobs"
+   target="_blank">
+    <i class="fa-solid fa-briefcase"></i>
+    Vagas disponíveis
+</a>
+
+<a href="#" class="linkedin">
+    <i class="fa-solid fa-globe"></i>
+    Site (Em Manutenção)
+</a>
+
+</div>
+
+</div>
+
+
+       </div>
+    </main>
+    <footer>
+    <div class="container">
+            Made in Tocantins
+    </div>
+    </footer>
+    <script>
+function toggleTheme() {
+    document.body.classList.toggle("dark");
+
+    const icon = document.querySelector(".theme-toggle i");
+    icon.classList.toggle("fa-moon");
+    icon.classList.toggle("fa-sun");
+}
+</script>
+
+</body>
+</html>
